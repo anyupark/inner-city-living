@@ -877,7 +877,7 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
         <div class="hv-to"><b><span class="js-wert">300.313</span> €</b><small>Möglicher Sachwert 2043*</small></div>
       </div>
-      <span class="hero-pill seq seq-5"><i></i><span>Noch <span class="js-free">13</span> von 18 Wohnungen frei</span></span>
+      <span class="hero-pill seq seq-5"><i></i><span>18 Wohnungen. Nur noch wenige frei.</span></span>
       <div class="hero-cta seq seq-5">
         <a href="#termin" class="btn btn-coral">Kostenloses Erstgespräch<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a href="#rechnung" class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19V11M12 19V5M19 19v-6"/></svg>Zahlen ansehen</a>
@@ -886,7 +886,7 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
     </div>
 
     <aside class="hcard seq seq-3" aria-label="Beispielrechnung: rund 116.000 Euro Netto-Einsatz, möglicher Sachwert rund 300.000 Euro">
-      <span class="hcard-avail"><i></i><span>Noch <span class="js-free">13</span> von 18 Wohnungen frei</span></span>
+      <span class="hcard-avail"><i></i><span>18 Wohnungen. Nur noch wenige frei.</span></span>
       <div class="hcard-top"><span class="hcard-kicker">Beispielrechnung · 54-m²-Wohnung</span></div>
       <div class="hrow eins">
         <div class="hrow-lbl"><span>Ihr Netto-Einsatz</span><b>116.062 €</b></div>
@@ -1035,7 +1035,7 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
     <div class="sec-head reveal">
       <span class="chap"><b>3</b>Ihre Wohnung</span>
       <h2>Kein Papier. Eine Wohnung, die Sie sich aussuchen.</h2>
-      <p class="lead">Zwei Häuser, 18 Einheiten, Baubeginn Frühjahr 2027 in der Steiermark. Tippen Sie auf ein Geschoss und sehen Sie, was noch frei ist.</p>
+      <p class="lead">Zwei Häuser, 18 Einheiten, Baubeginn Frühjahr 2027 in der Steiermark. Tippen Sie auf ein Geschoss und sehen Sie sich die Wohnungen an.</p>
     </div>
     <div class="facts-chips reveal">
       <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6-5.3-6-10a6 6 0 0 1 12 0c0 4.7-6 10-6 10z"/><circle cx="12" cy="11" r="2.2"/></svg><b>Steiermark</b> · innerstädtisch</span>
@@ -1050,22 +1050,22 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
     <div class="bpick reveal d1" id="bpick">
       <span class="bhint">Geschoss wählen</span>
       <img src="assets/hero-sketch.jpg" alt="Inner City Living, Architekturskizze der beiden Häuser">
-      <button type="button" class="bfloor" data-floor="OG2" style="--t:33%;--h:16%"><span class="fl">2. Obergeschoss</span><span class="fc"><span data-fc="OG2">0</span> frei</span></button>
-      <button type="button" class="bfloor" data-floor="OG1" style="--t:49%;--h:14%"><span class="fl">1. Obergeschoss</span><span class="fc"><span data-fc="OG1">0</span> frei</span></button>
-      <button type="button" class="bfloor on" data-floor="EG" style="--t:63%;--h:15%"><span class="fl">Erdgeschoss</span><span class="fc"><span data-fc="EG">0</span> frei</span></button>
+      <button type="button" class="bfloor" data-floor="OG2" style="--t:33%;--h:16%"><span class="fl">2. Obergeschoss</span><span class="fc">ansehen</span></button>
+      <button type="button" class="bfloor" data-floor="OG1" style="--t:49%;--h:14%"><span class="fl">1. Obergeschoss</span><span class="fc">ansehen</span></button>
+      <button type="button" class="bfloor on" data-floor="EG" style="--t:63%;--h:15%"><span class="fl">Erdgeschoss</span><span class="fc">ansehen</span></button>
     </div>
     <div class="u-filters reveal">
       <span class="u-flabel" id="uFloorName">Erdgeschoss</span>
       <button type="button" class="u-chip" data-floor="all">Alle 18 zeigen</button>
-      <label class="u-toggle"><input type="checkbox" id="onlyFree">Nur verfügbare</label>
+      <label class="u-toggle"><input type="checkbox" id="onlyFree">Verkaufte ausblenden</label>
     </div>
     <div class="units-grid reveal" id="unitList"></div>
     <div class="u-summary reveal">
-      <div><span class="num js-free">13</span><small>von 18 Einheiten aktuell verfügbar</small></div>
+      <div><span class="num">18</span><small>Wohnungen, nur noch wenige frei</small></div>
       <div><span class="num">52&thinsp;–&thinsp;131</span><small>m² Wohnungsgrößen</small></div>
       <div><span class="num">⅓</span><small>unter ortsüblicher Miete, deshalb fast kein Leerstand</small></div>
     </div>
-    <p class="u-note reveal">Der Verfügbarkeitsstand kann sich ändern. Verbindliche Auskunft erhalten Sie im Erstgespräch. Mit „Diese Wohnung interessiert mich“ merken wir uns Ihre Auswahl für das Gespräch, unverbindlich.</p>
+    <p class="u-note reveal">Mehrere Wohnungen sind bereits verkauft, für weitere laufen Gespräche mit Interessenten. Der Verfügbarkeitsstand kann sich ändern. Verbindliche Auskunft erhalten Sie im Erstgespräch. Mit „Diese Wohnung interessiert mich“ merken wir uns Ihre Auswahl für das Gespräch, unverbindlich.</p>
   </div>
 </section>
 
@@ -1340,7 +1340,7 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
 </div>
 
 <div class="sticky-cta">
-  <p>Noch <span class="num js-free">13</span> von 18 Wohnungen frei</p>
+  <p>18 Wohnungen. <span class="num" style="white-space:nowrap">Nur noch wenige frei.</span></p>
   <a href="#termin" class="btn btn-coral" style="padding:10px 18px;font-size:.8rem">Erstgespräch →</a>
 </div>
 
@@ -1445,9 +1445,6 @@ const toast=(()=>{const t=document.getElementById('toast');let h;return msg=>{if
     {id:'17',size:'74,90',r:2,f:'OG2',ft:['Balkon','Terrasse','Keller'],sold:true},
     {id:'18',size:'56,16',r:1,f:'OG2',ft:['Balkon','Keller'],sold:false},
   ];
-  const nFree=U.filter(u=>!u.sold).length;
-  const fill=()=>document.querySelectorAll('.js-free').forEach(e=>e.textContent=nFree); fill(); document.addEventListener('DOMContentLoaded',fill);
-  document.querySelectorAll('[data-fc]').forEach(e=>e.textContent=U.filter(u=>u.f===e.dataset.fc&&!u.sold).length);
   let floor='EG',onlyFree=false,want=ICL.get('unit');
   const label=u=>`Top ${u.id} · ${u.size} m² · ${u.r} Zimmer · ${FL[u.f]}`;
   function render(){
@@ -1458,7 +1455,7 @@ const toast=(()=>{const t=document.getElementById('toast');let h;return msg=>{if
     list.innerHTML=rows.map(u=>`<article class="ucard${u.sold?' sold':''}">
       <button class="ucard-plan" type="button" data-plan="assets/units/top${u.id}.jpg" data-cap="${label(u)}">
         <span class="ucard-floortag">${FL[u.f]}</span>
-        <span class="badge ${u.sold?'sold':'frei'}">${u.sold?'Verkauft':'Verfügbar'}</span>
+        <span class="badge ${u.sold?'sold':'frei'}">${u.sold?'Verkauft':'Auf Anfrage'}</span>
         <img src="assets/units/top${u.id}.jpg" alt="Grundriss Top ${u.id}" loading="lazy">
         <span class="ucard-zoom"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>Grundriss</span>
       </button>
