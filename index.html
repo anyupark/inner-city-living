@@ -20,27 +20,27 @@
 <meta name="twitter:image" content="https://www.innercity-living.com/assets/hero-bluehour.jpg">
 <title>Inner City Living, Steuern sparen mit gefördertem Neu-Bauherrenmodell in der Steiermark | Glacis Immobilien</title>
 <meta name="description" content="Trotz niedriger Miete eine hohe Rendite: Das geförderte Neu-Bauherrenmodell (A-Sanierung) in der Steiermark. Verstehen Sie in 4 Minuten, wie Förderung und steuerliche Vorteile aus rund 116.000 € Netto-Einsatz einen möglichen Sachwert von rund 300.000 € machen. Kostenloses Erstgespräch.">
-<!-- Meta Pixel 1595229681750516 + Google Analytics 4: both loaded only after consent (see cookie banner / Datenschutz) -->
+<!-- Meta Pixel 1595229681750516 + Microsoft Clarity: both loaded only after consent (see cookie banner / Datenschutz) -->
 <script>
 window.iclPixelLoaded=false;
 window.iclLoadPixel=function(){if(window.iclPixelLoaded)return;window.iclPixelLoaded=true;
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init','1595229681750516');fbq('track','PageView');};
 window.iclTrack=function(ev,params,opts){if(window.iclPixelLoaded&&window.fbq){try{fbq('track',ev,params||{},opts||{});}catch(e){}}};
-// GA4: paste the Measurement ID here. While it is empty, nothing from Google is loaded.
-window.ICL_GA4_ID='';
-window.iclGaLoaded=false;window.dataLayer=window.dataLayer||[];
-window.gtag=function(){window.dataLayer.push(arguments);};
-window.iclLoadGA=function(){var id=window.ICL_GA4_ID;if(window.iclGaLoaded||!id)return;window.iclGaLoaded=true;
-  var t=document.createElement('script');t.async=true;t.src='https://www.googletagmanager.com/gtag/js?id='+id;document.head.appendChild(t);
-  gtag('js',new Date());gtag('config',id,{allow_google_signals:false,allow_ad_personalization_signals:false});};
-window.iclGa=function(ev,params){if(window.iclGaLoaded){try{gtag('event',ev,params||{});}catch(e){}}};
-// Funnel step: custom event for Meta, plain event for GA4, once per page view. No income value or contact data is sent.
-window.iclFunnel=(function(){var seen={};return function(metaEv,gaEv){if(seen[gaEv])return;
-  if(!window.iclPixelLoaded&&!window.iclGaLoaded)return;seen[gaEv]=1;
-  if(window.iclPixelLoaded&&window.fbq){try{fbq('trackCustom',metaEv);}catch(e){}}window.iclGa(gaEv);};})();
-// 'icl_cookie_consent_ga' marks consent given to the banner text that names Google Analytics
-try{if(localStorage.getItem('icl_cookie_consent')==='all'){window.iclLoadPixel();if(localStorage.getItem('icl_cookie_consent_ga')==='1')window.iclLoadGA();}}catch(e){}
+// Microsoft Clarity project ID. While it is empty, nothing from Microsoft is loaded.
+window.ICL_CLARITY_ID='10237xypz4t';
+window.iclClarityLoaded=false;
+window.iclLoadClarity=function(){var id=window.ICL_CLARITY_ID;if(window.iclClarityLoaded||!id)return;window.iclClarityLoaded=true;
+  window.clarity=window.clarity||function(){(window.clarity.q=window.clarity.q||[]).push(arguments);};
+  window.clarity('consentv2',{ad_Storage:'denied',analytics_Storage:'granted'});
+  var t=document.createElement('script');t.async=true;t.src='https://www.clarity.ms/tag/'+id;document.head.appendChild(t);};
+window.iclStat=function(ev){if(window.iclClarityLoaded){try{window.clarity('event',ev);}catch(e){}}};
+// Funnel step: custom event for Meta and Clarity, once per page view. No income value or contact data is sent.
+window.iclFunnel=(function(){var seen={};return function(metaEv,statEv){if(seen[statEv])return;
+  if(!window.iclPixelLoaded&&!window.iclClarityLoaded)return;seen[statEv]=1;
+  if(window.iclPixelLoaded&&window.fbq){try{fbq('trackCustom',metaEv);}catch(e){}}window.iclStat(statEv);};})();
+// 'icl_cookie_consent_clarity' marks consent given to the banner text that names Microsoft Clarity
+try{if(localStorage.getItem('icl_cookie_consent')==='all'){window.iclLoadPixel();if(localStorage.getItem('icl_cookie_consent_clarity')==='1')window.iclLoadClarity();}}catch(e){}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1153,7 +1153,7 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
       </div>
     </div>
     <div class="reveal d2">
-      <form id="leadform" class="wiz" novalidate>
+      <form id="leadform" class="wiz" novalidate data-clarity-mask="true">
         <div class="wprog"><i class="on"></i><i></i><i></i></div>
         <div class="wstep on" data-step="1">
           <h3>Was trifft auf Sie zu?</h3>
@@ -1307,8 +1307,8 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
     <p><strong>Formulardienst (Auftragsverarbeiter):</strong> Für die technische Verarbeitung und Zustellung der Formularübermittlungen setzen wir den Dienst <strong>Web3Forms</strong> (USA) als Auftragsverarbeiter ein. Die Übertragung erfolgt verschlüsselt (TLS); übermittelt werden ausschließlich die von Ihnen eingegebenen Angaben sowie Ihre Auswahl auf dieser Seite (z. B. Einkommensbereich, gemerkte Wohnung, Fragen). Die Daten werden an unsere E-Mail-Adresse zugestellt und bei Web3Forms nicht dauerhaft gespeichert. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (vorvertragliche Anfrage). Zum Schutz vor automatisiertem Missbrauch setzen wir ein für Sie unsichtbares Prüffeld (Honeypot) und eine Zeitprüfung ein; es kommt kein Drittanbieter-CAPTCHA zum Einsatz.</p>
 <h3>Meta-Pixel (Facebook &amp; Instagram)</h3>
 <p>Sofern Sie einwilligen („Alle Cookies erlauben“), binden wir den <strong>Meta-Pixel</strong> ein (Anbieter: Meta Platforms Ireland Ltd., 4 Grand Canal Square, Dublin 2, Irland). Der Pixel setzt Cookies (u. a. _fbp) und übermittelt Nutzungs- und Ereignisdaten (Seitenaufruf, Vormerken einer Wohnung, Beginn und einzelne Schritte des Anfrageformulars, Absenden einer Anfrage) an Meta, damit wir die Wirksamkeit unserer Werbeanzeigen auf Facebook und Instagram messen und passende Zielgruppen bilden können. Dabei können Daten auch an die Meta Platforms, Inc. in die USA übertragen werden; Meta ist nach dem EU-U.S. Data Privacy Framework zertifiziert, ergänzend kommen Standardvertragsklauseln zur Anwendung. Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO, die Sie jederzeit mit Wirkung für die Zukunft über die Cookie-Einstellungen im Seitenfuß widerrufen können. Ohne Ihre Einwilligung wird der Pixel nicht geladen und es werden keine Daten an Meta übertragen. Weitere Informationen: facebook.com/privacy/policy.</p>
-<h3>Google Analytics</h3>
-<p>Sofern Sie einwilligen („Alle Cookies erlauben“), nutzen wir <strong>Google Analytics 4</strong> (Anbieter: Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland). Google Analytics setzt Cookies (u. a. _ga) und verarbeitet Nutzungsdaten (u. a. aufgerufene Seiten, Verweildauer, Klicks, Schritte im Anfrageformular, Herkunft des Besuchs, Geräte- und Browserdaten, ungefährer Standort), damit wir die Nutzung unserer Website auswerten und verbessern können. Ihre Formularangaben (Name, E-Mail, Telefon, Nachricht, Einkommensbereich) übermitteln wir nicht an Google Analytics. Dabei können Daten auch an die Google LLC in die USA übertragen werden; Google ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO, die Sie jederzeit mit Wirkung für die Zukunft über die Cookie-Einstellungen im Seitenfuß widerrufen können. Ohne Ihre Einwilligung wird Google Analytics nicht geladen. Weitere Informationen: policies.google.com/privacy.</p>
+<h3>Microsoft Clarity</h3>
+<p>Sofern Sie einwilligen („Alle Cookies erlauben“), nutzen wir <strong>Microsoft Clarity</strong> (Anbieter: Microsoft Ireland Operations Limited, One Microsoft Place, South County Business Park, Leopardstown, Dublin 18, Irland). Clarity setzt Cookies (u. a. _clck, _clsk) und erfasst, wie Besucher unsere Website nutzen, u. a. Mausbewegungen, Klicks, Scrolltiefe, Verweildauer, Geräte- und Browserdaten sowie den ungefähren Standort. Daraus entstehen Heatmaps und Aufzeichnungen einzelner Besuche, mit denen wir die Website verbessern. Ihre Eingaben im Anfrageformular (Name, E-Mail, Telefon, Nachricht) sind in den Aufzeichnungen maskiert; Klicks auf Auswahlfelder können sichtbar sein. Dabei können Daten auch an die Microsoft Corporation in die USA übertragen werden; Microsoft ist nach dem EU-U.S. Data Privacy Framework zertifiziert. Rechtsgrundlage ist Ihre Einwilligung gemäß Art. 6 Abs. 1 lit. a DSGVO, die Sie jederzeit mit Wirkung für die Zukunft über die Cookie-Einstellungen im Seitenfuß widerrufen können. Ohne Ihre Einwilligung wird Clarity nicht geladen. Weitere Informationen: privacy.microsoft.com/privacystatement.</p>
 <h3>Server-Logfiles</h3>
     <p>Beim Aufruf unserer Website werden automatisch Server-Logfiles erstellt (aufgerufene Datei/Seite, übertragene Datenmenge, Abrufstatus, Browsertyp und -version, Betriebssystem, Referrer-URL). Die Verarbeitung dient der Funktionsfähigkeit, Sicherheit und Stabilität (Rechtsgrundlage: berechtigtes Interesse) und die Daten werden spätestens nach 12 Wochen gelöscht, sofern nicht zu Beweiszwecken benötigt.</p>
     <h3>SSL-Verschlüsselung</h3>
@@ -1325,7 +1325,7 @@ footer{background:var(--ink-2);color:rgba(245,243,238,.6);padding:60px 0 38px}
   <div class="ck-inner">
     <div class="ck-text">
       <h4>Unsere Webseite nutzt Cookies</h4>
-      <p>Wir verwenden technisch notwendige Cookies für den Betrieb der Seite und, mit Ihrer Einwilligung, Google Analytics zur Auswertung der Nutzung unserer Website und den Meta-Pixel zur Erfolgsmessung unserer Anzeigen. Weitere Informationen finden Sie in unserer <a href="#" data-modal="datenschutz">Datenschutzerklärung</a>. Klicken Sie „Alle Cookies erlauben", um auch Statistik- und Marketing-Cookies zu akzeptieren, oder „Nur erforderliche", um nur technisch notwendige zuzulassen.</p>
+      <p>Wir verwenden technisch notwendige Cookies für den Betrieb der Seite und, mit Ihrer Einwilligung, Microsoft Clarity zur Auswertung der Nutzung unserer Website (u. a. Aufzeichnung von Klicks und Scrollverhalten) und den Meta-Pixel zur Erfolgsmessung unserer Anzeigen. Weitere Informationen finden Sie in unserer <a href="#" data-modal="datenschutz">Datenschutzerklärung</a>. Klicken Sie „Alle Cookies erlauben", um auch Statistik- und Marketing-Cookies zu akzeptieren, oder „Nur erforderliche", um nur technisch notwendige zuzulassen.</p>
     </div>
     <div class="ck-actions">
       <button class="ck-essential" type="button">Nur erforderliche</button>
@@ -1477,7 +1477,7 @@ const toast=(()=>{const t=document.getElementById('toast');let h;return msg=>{if
   list.addEventListener('click',e=>{
     const w=e.target.closest('.uwant'); if(!w)return;
     want=w.dataset.unit; ICL.set('unit',want); render();
-    window.iclTrack&&window.iclTrack('AddToWishlist',{content_name:want,content_category:'Wohnung'});window.iclGa('add_to_wishlist',{unit:want});
+    window.iclTrack&&window.iclTrack('AddToWishlist',{content_name:want,content_category:'Wohnung'});window.iclStat('add_to_wishlist');
     toast(want.split(' · ')[0]+' vorgemerkt. Wir besprechen sie im Erstgespräch.');
     const sp=document.querySelector('.sticky-cta p'); if(sp)sp.innerHTML=`<span class="num">${want.split(' · ')[0]}</span> vorgemerkt · unverbindlich`;
     document.dispatchEvent(new CustomEvent('icl:change'));
@@ -1589,7 +1589,7 @@ const toast=(()=>{const t=document.getElementById('toast');let h;return msg=>{if
   const incPicked=()=>{const b=f.querySelector('[data-field="einkommen"] button.on');return b?b.textContent:'';},winc=document.getElementById('winc');
   f.querySelector('[data-field="einkommen"]').addEventListener('click',()=>{winc.hidden=true;});
   f.querySelectorAll('.wnext').forEach(b=>b.addEventListener('click',()=>{
-    if(cur===1){const v=incPicked();if(!v){winc.hidden=false;return;}if(v===INC_LOW){window.iclGa('form_not_eligible');show(0);return;}window.iclFunnel('FormStart','form_start_icl');}
+    if(cur===1){const v=incPicked();if(!v){winc.hidden=false;return;}if(v===INC_LOW){show(0);return;}window.iclFunnel('FormStart','form_start');}
     if(cur===2)window.iclFunnel('FormContactStep','form_contact_step');
     show(cur+1);}));
   f.querySelectorAll('.wfix').forEach(b=>b.addEventListener('click',()=>show(1)));
@@ -1621,7 +1621,7 @@ const toast=(()=>{const t=document.getElementById('toast');let h;return msg=>{if
       .then(r=>{if(!r.ok)throw new Error((r.d&&r.d.message)||'submit_failed');
         f.querySelectorAll('.wstep,.wprog').forEach(n=>n.style.display='none');document.getElementById('formok').classList.add('show');
         window.iclTrack&&window.iclTrack('Lead',{content_name:'Erstgespräch Inner City Living',content_category:'Neu-Bauherrenmodell',currency:'EUR',value:0},{eventID:'lead-'+Date.now()});
-        window.iclGa('generate_lead');
+        window.iclStat('lead');
         try{localStorage.removeItem('icl_unit');}catch(e){}})
       .catch(()=>{btn.disabled=false;btn.innerHTML=prev;showErr('Das Absenden hat leider nicht geklappt. Bitte versuchen Sie es erneut oder schreiben Sie uns direkt: <a href="mailto:office@glacis-immobilien.com">office@glacis-immobilien.com</a> · <a href="tel:+4338424785">+43 3842 43 7 85</a>');});
   });
@@ -1637,9 +1637,9 @@ const toast=(()=>{const t=document.getElementById('toast');let h;return msg=>{if
   const banner=document.getElementById('cookieBanner');
   if(banner){
     let c=null;try{c=localStorage.getItem('icl_cookie_consent');}catch(e){}
-    let g=null;try{g=localStorage.getItem('icl_cookie_consent_ga');}catch(e){}
-    if(!c||(c==='all'&&!g&&window.ICL_GA4_ID))setTimeout(()=>banner.classList.add('show'),900);
-    const setC=v=>{try{localStorage.setItem('icl_cookie_consent',v);}catch(e){}banner.classList.remove('show');if(v==='all'){try{localStorage.setItem('icl_cookie_consent_ga','1');}catch(e){}window.iclLoadPixel();window.iclLoadGA();}else{try{localStorage.removeItem('icl_cookie_consent_ga');}catch(e){}if(window.iclPixelLoaded||window.iclGaLoaded)location.reload();}};
+    let g=null;try{g=localStorage.getItem('icl_cookie_consent_clarity');}catch(e){}
+    if(!c||(c==='all'&&!g&&window.ICL_CLARITY_ID))setTimeout(()=>banner.classList.add('show'),900);
+    const setC=v=>{try{localStorage.setItem('icl_cookie_consent',v);}catch(e){}banner.classList.remove('show');if(v==='all'){try{localStorage.setItem('icl_cookie_consent_clarity','1');}catch(e){}window.iclLoadPixel();window.iclLoadClarity();}else{try{localStorage.removeItem('icl_cookie_consent_clarity');}catch(e){}if(window.iclPixelLoaded||window.iclClarityLoaded)location.reload();}};
     banner.querySelector('.ck-all').addEventListener('click',()=>setC('all'));
     banner.querySelector('.ck-essential').addEventListener('click',()=>setC('essential'));
     document.querySelectorAll('[data-cookie]').forEach(t=>t.addEventListener('click',e=>{e.preventDefault();banner.classList.add('show');}));
